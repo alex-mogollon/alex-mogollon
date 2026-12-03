@@ -2,7 +2,7 @@
 
 **University of Chicago '26** w/ a 
 **B.A. in Economics and a Minor in Astrophysics.** 
-I hold experience as an astrophysical researcher, economics teacher, and political strategist. I am dedicated to exploring the complexities of political economy, finance and cosmology and am driven by a passion to understand decision making, the early universe, and complex markets.
+I hold experience as an astrophysical researcher, economics teacher, and political strategist. I am dedicated to exploring the complexities of political economy, finance, and cosmology and am driven by a passion to understand decision making and the anatomy of complex markets.
 
 #### Focus Areas
 - **Quantitative Risk & Econometrics:** Portfolio stress-testing, Custom Black-Scholes, Fat-tailed Monte Carlo simulations, empirical/causal modeling in **Python** (`pandas`, `numpy`, `scipy`, `yfinance`) and **Stata**.
