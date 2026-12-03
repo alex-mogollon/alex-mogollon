@@ -10,8 +10,8 @@ I hold experience as an astrophysical researcher, economics teacher, and politic
 - **Science & Research Policy:** Archival and empirical work. Spans everything from clean-energy permitting/grants in states like Michigan and Alabama to space/lunar infrastructure economics from the 1925 Moon Committee to the Apollo Missions.
 
 #### Featured Work
-- **[Sovereign Bond Markets as the 4th Branch of Government](https://github.com/alex-mogollon/Sovereign-Bond-Vigilantes)** — Essay examining how price-sensitive marginal buyers and bond market repricing constrain fiscal and monetary policy across the US, UK, and Japan.
-- **[Divvy Precipitation Econometrics](https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics)** — Econometric analysis examining weather sensitivity and urban bikeshare demand.
+- **[Sovereign Bond Markets as the 4th Branch of Government](https://github.com/alex-mogollon/Sovereign-Bond-Vigilantes)** — Essay examining how bond vigilantes and price-sensitive marginal buyers affect debt markets and constrain fiscal and monetary policy across the US, UK, and Japan.
+- **[Divvy Precipitation Econometrics](https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics)** — Econometric analysis examining the effect of bad weather on bike riding demand in Chicago for 2019.
 **Portfolio Risk & Option Repricing Engine** *(upcoming)* — Python notebook integrating live market data, Black-Scholes pricing, beta regressions, and Monte Carlo stress tests.
 - **Mock Risk Management Booklet & Course Materials** *(upcoming)* — Fixed Income, Monetary Policy, Inflation, Risk premia, TA notes, and presentations.
 
