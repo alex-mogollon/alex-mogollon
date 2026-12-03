@@ -1,6 +1,6 @@
 ### Hi, I'm Alex Mogollon!
 
-**University of Chicago '26** 
+**University of Chicago '26** w/ a 
 **B.A. in Economics, Minor in Astrophysics** 
 I'm hold experience as an astrophysical researcher, economics teacher, and political strategist. I am dedicated to exploring the complexities of political economy, finance and cosmology and am driven by a passion to understand decision making, the early universe, and complex markets.
 
