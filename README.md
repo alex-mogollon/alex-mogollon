@@ -15,4 +15,4 @@ I hold experience as an astrophysical researcher, economics teacher, and politic
 **Portfolio Risk & Option Repricing Engine** *(upcoming)* — Python notebook integrating live market data, Black-Scholes pricing, beta regressions, and Monte Carlo stress tests.
 - **Mock Risk Management Booklet & Course Materials** *(upcoming)* — Fixed Income, Monetary Policy, Inflation, Risk premia, TA notes, and presentations.
 
-**Connect:** [LinkedIn](www.linkedin.com/in/alex-mogollon-989dd439) · [Email](mailto:alexmogollon123@gmail.com)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/alex-mogollon-989dd439) · [Email](mailto:alexmogollon123@gmail.com)
