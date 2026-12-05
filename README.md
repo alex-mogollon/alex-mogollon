@@ -1,4 +1,4 @@
-### Hi, I'm Alex Mogollon!
+## Hi, I'm Alex Mogollon!
 
 **University of Chicago '26** w/ a 
 **B.A. in Economics and a Minor in Astrophysics.** 
