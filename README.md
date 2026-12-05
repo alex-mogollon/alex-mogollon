@@ -21,4 +21,4 @@ I hold experience as an astrophysical researcher, economics teacher, and politic
 - **[Money & Banking Recitations](https://github.com/alex-mogollon/money-and-banking-recitations)** — Teaching assistant slides covering monetary aggregates, Fed balance sheet mechanics, yield curves, loanable funds, and more.
 - **Mock Risk Management Booklet** *(upcoming)* — Fixed income, risk premia, and portfolio risk frameworks.
 
-- **Connect:** [LinkedIn](https://www.linkedin.com/in/alex-mogollon-989dd439) · [Email](mailto:alexmogollon123@gmail.com)
+- ### **Connect:** [LinkedIn](https://www.linkedin.com/in/alex-mogollon-989dd439) · [Email](mailto:alexmogollon123@gmail.com)
