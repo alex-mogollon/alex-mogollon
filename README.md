@@ -15,10 +15,9 @@ I hold experience as an astrophysical researcher, economics teacher, and politic
 - **Quantitative Risk & Macro Modeling:** Modeling Black Swans, stochastic and path-dependent volatility, and machine learning models.
 
 #### Featured Work
+- **[Mock Risk Model](https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics)** — Fixed income, risk premia, and portfolio risk frameworks.
+- **[Divvy Causal Analysis Econometrics](https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics)** — Econometric analysis examining the effect of bad weather on bike riding demand in Chicago for 2019.
 - **[Sovereign Bond Markets as the 4th Branch of Government](https://github.com/alex-mogollon/Sovereign-Bond-Vigilantes)** — Essay examining how bond vigilantes and price-sensitive marginal buyers affect debt markets and constrain fiscal and monetary policy across the US, UK, and Japan.
-- **[Divvy Precipitation Econometrics](https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics)** — Econometric analysis examining the effect of bad weather on bike riding demand in Chicago for 2019.
-- **Portfolio Risk & Option Repricing Engine** *(upcoming)* — Python notebook integrating live market data, Black-Scholes pricing, beta regressions, and Monte Carlo stress tests.
 - **[Money & Banking Recitations](https://github.com/alex-mogollon/money-and-banking-recitations)** — Teaching assistant slides covering monetary aggregates, Fed balance sheet mechanics, yield curves, loanable funds, and more.
-- **Mock Risk Management Booklet** *(upcoming)* — Fixed income, risk premia, and portfolio risk frameworks.
 
 #### **Connect:** [LinkedIn](https://www.linkedin.com/in/alex-mogollon-989dd439) · [Email](mailto:alexmogollon123@gmail.com)
