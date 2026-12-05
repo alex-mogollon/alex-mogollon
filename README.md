@@ -7,7 +7,12 @@ I hold experience as an astrophysical researcher, economics teacher, and politic
 #### Focus Areas
 - **Risk & Econometrics:** Portfolio stress-testing, Custom Black-Scholes, Fat-tailed Monte Carlo sims, empirical/causal modeling in **Python** (`pandas`, `numpy`, `scipy`, `yfinance`) and **Stata**.
 - **Macro, Fixed Income, & Sovereign Debt Research:** Analysis of global yield curve dynamics, fiscal dominance, reserve currenices, market microstructure, and historical constraints on economic policy.
-- **Science & Research Policy:** Archival and empirical work. Spans everything from clean-energy permitting/grants in states like Michigan and Alabama to space/lunar infrastructure economics from the 1925 Moon Committee to the Apollo Missions.
+- **Science & Research Policy:** Archival and empirical work. Spans everything from clean-energy permitting/grants forstates like Michigan and Alabama to space/lunar infrastructure economics from the 1925 Moon Committee to the Apollo Missions.
+
+#### Areas I want to explore more
+- **Early Universe Cosmology:** Inflationary dynamics (the inflaton field), Baryon Acoustic Oscillations, high energy neutrinos, CP violation, and pulsar timing arrays.
+- **History & Philosophy of Science (STS):** Paradigm shifts, theoretical consensus, language games (Wittgenstein) and science communication.
+- **Quantitative Risk & Macro Modeling:** Modeling Black Swans, stochastic and path-dependent volatility, and machine learning models.
 
 #### Featured Work
 - **[Sovereign Bond Markets as the 4th Branch of Government](https://github.com/alex-mogollon/Sovereign-Bond-Vigilantes)** — Essay examining how bond vigilantes and price-sensitive marginal buyers affect debt markets and constrain fiscal and monetary policy across the US, UK, and Japan.
