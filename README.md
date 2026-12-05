@@ -6,7 +6,7 @@
 #### Focus Areas
 - **Risk & Econometrics:** Portfolio stress-testing, Custom Black-Scholes, Fat-tailed Monte Carlo sims, empirical/causal modeling in **Python** (`pandas`, `numpy`, `scipy`, `yfinance`) and **Stata**.
 - **Macro, Fixed Income, & Sovereign Debt Research:** Analysis of global yield curve dynamics, fiscal dominance, reserve currencies, market microstructure, and historical constraints on economic policy.
-- **Astro & Energy Research/Policy:** Archival and empirical work. Spans everything from clean-energy permitting/grants to lunar infrastructure economics, the 1925 Moon Committee, and Apollo Missions.
+- **Astro & Energy Research:** Archival and empirical work. Spans everything from clean-energy permitting/grants to lunar infrastructure economics, the 1925 Moon Committee, and Apollo Missions.
 
 #### Areas I want to explore
 - **Early Universe Cosmology:** Inflationary dynamics (the inflaton field), Baryon Acoustic Oscillations, high energy neutrinos, CP violation, and pulsar timing arrays.
