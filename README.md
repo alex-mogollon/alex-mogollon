@@ -6,8 +6,8 @@ I hold experience as an astrophysical researcher, economics teacher, and politic
 
 #### Focus Areas
 - **Risk & Econometrics:** Portfolio stress-testing, Custom Black-Scholes, Fat-tailed Monte Carlo sims, empirical/causal modeling in **Python** (`pandas`, `numpy`, `scipy`, `yfinance`) and **Stata**.
-- **Macro, Fixed Income, & Sovereign Debt Research:** Analysis of global yield curve dynamics, fiscal dominance, reserve currenices, market microstructure, and historical constraints on economic policy.
-- **Science & Research Policy:** Archival and empirical work. Spans everything from clean-energy permitting/grants forstates like Michigan and Alabama to space/lunar infrastructure economics from the 1925 Moon Committee to the Apollo Missions.
+- **Macro, Fixed Income, & Sovereign Debt Research:** Analysis of global yield curve dynamics, fiscal dominance, reserve currencies, market microstructure, and historical constraints on economic policy.
+- **Science & Research Policy:** Archival and empirical work. Spans everything from clean-energy permitting/grants to lunar infrastructure economics, the 1925 Moon Committee, and Apollo Missions.
 
 #### Areas I want to explore
 - **Early Universe Cosmology:** Inflationary dynamics (the inflaton field), Baryon Acoustic Oscillations, high energy neutrinos, CP violation, and pulsar timing arrays.
@@ -15,7 +15,7 @@ I hold experience as an astrophysical researcher, economics teacher, and politic
 - **Quantitative Risk & Macro Modeling:** Modeling Black Swans, stochastic and path-dependent volatility, and machine learning models.
 
 #### Featured Work
-- **[Mock Risk Model](https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics)** — Fixed income, risk premia, and portfolio risk frameworks.
+- **[Mock Risk Model]([https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics](https://github.com/alex-mogollon/Mock-Risk-Model))** — A mock portfolio containing traditional technology and AI stocks along with ensuing risk metrics, stress tests, correlations, and more 
 - **[Divvy Causal Analysis Econometrics](https://github.com/alex-mogollon/Divvy-Precipitation-Econometrics)** — Econometric analysis examining the effect of bad weather on bike riding demand in Chicago for 2019.
 - **[Sovereign Bond Markets as the 4th Branch of Government](https://github.com/alex-mogollon/Sovereign-Bond-Vigilantes)** — Essay examining how bond vigilantes and price-sensitive marginal buyers affect debt markets and constrain fiscal and monetary policy across the US, UK, and Japan.
 - **[Money & Banking Recitations](https://github.com/alex-mogollon/money-and-banking-recitations)** — Teaching assistant slides covering monetary aggregates, Fed balance sheet mechanics, yield curves, loanable funds, and more.
