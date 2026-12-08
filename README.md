@@ -9,7 +9,7 @@
 - **Astro & Energy Research:** Archival and empirical work. Spans everything from clean-energy permitting/grants to lunar infrastructure economics, the 1925 Moon Committee, and Apollo Missions.
 
 #### Areas I want to explore
-- **Early Universe Cosmology:** Inflationary dynamics (the inflaton field), Baryon Acoustic Oscillations, high energy neutrinos, CP violation, and pulsar timing arrays.
+- **Early Universe Cosmology:** Inflationary dynamics (the inflaton field), AGNs, high energy neutrinos, CP violation, and pulsar timing arrays.
 - **History & Philosophy of Science:** Paradigm shifts, theoretical consensus, language games (Wittgenstein), and general science communication.
 - **Quantitative Risk & Macro Modeling:** Modeling Black Swans, stochastic and path-dependent volatility, and machine learning models.
 
