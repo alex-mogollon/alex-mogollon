@@ -9,9 +9,10 @@
 - **Astro & Energy Research:** Archival and empirical work. Spans everything from clean-energy permitting/grants to lunar infrastructure economics, the 1925 Moon Committee, and Apollo Missions.
 
 #### Areas I want to explore
-- **Early Universe Cosmology:** The Inflaton field, AGNs, superclusters & supervoids, high energy neutrinos, CP violation, and pulsar timing arrays.
-- **History & Philosophy of Science:** Paradigm shifts, theoretical consensus, language games (Wittgenstein), and general science communication.
-- **Quantitative Risk & Macro Modeling:** Modeling Black Swans, stochastic and path-dependent volatility, and machine learning models.
+- **Space & Energy Economics:** Lunar/orbital infrastructure financing, space based clean energy, Lunar/Martian exploration and political economy
+- **Quantitative Risk & Macro Modeling:** Black Swans, tail-risk estimation, stochastic volatility, econometric policy evaluation
+- **Early Universe Cosmology:** The Inflaton field, AGNs, superclusters & supervoids, high energy neutrinos, CP violation, pulsar timing arrays
+- **History & Philosophy of Science:** Paradigm shifts, theoretical consensus, general science communication
 
 #### Featured Work
 - **[Mock Risk Model](https://github.com/alex-mogollon/Mock-Risk-Model)** — A mock portfolio containing traditional technology and AI stocks along with ensuing risk metrics, stress tests, correlations, and more 
