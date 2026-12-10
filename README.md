@@ -6,12 +6,12 @@
 #### Focus Areas
 - **Risk & Econometrics:** Portfolio stress-testing, Custom Black-Scholes, Fat-tailed Monte Carlo sims, empirical/causal modeling in **Python** (`pandas`, `numpy`, `scipy`, `yfinance`) and **Stata**.
 - **Macro, Fixed Income, & Sovereign Debt Research:** Analysis of global yield curve dynamics, fiscal dominance, reserve currencies, market microstructure, and historical constraints on economic policy.
-- **Astro & Energy Research:** Archival and empirical work. Spans everything from clean-energy permitting/grants to lunar infrastructure economics, the 1925 Moon Committee, and Apollo Missions.
+- **Astro & Energy Research:** Archival and historical research on 20th-century lunar science, mapping the Frederick E. Wright estate, the Carnegie Moon Committee, and pre-Apollo planetary mapping workflows
 
 #### Areas I want to explore
-- **Space & Energy Economics:** Lunar/orbital infrastructure financing, space based clean energy, Lunar/Martian exploration and political economy
+- **Space & Energy Economics:** Lunar infrastructure financing, space based clean energy, Lunar political economy
 - **Quantitative Risk & Macro Modeling:** Black Swans, tail-risk estimation, stochastic volatility, econometric policy evaluation
-- **Early Universe Cosmology:** The Inflaton field, AGNs, superclusters & supervoids, high energy neutrinos, CP violation, pulsar timing arrays
+- **Early Universe Cosmology:** The Inflaton field, AGNs, gamma-ray bursts, superclusters & supervoids, high energy neutrinos, pulsar timing arrays, SETI
 - **History & Philosophy of Science:** Paradigm shifts, theoretical consensus, general science communication
 
 #### Featured Work
