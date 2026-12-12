@@ -11,7 +11,7 @@
 #### Areas I want to explore
 - **Space & Energy Economics:** Lunar infrastructure financing, space based clean energy, Lunar political economy
 - **Quantitative Risk & Macro Modeling:** Black Swans, tail-risk estimation, stochastic volatility, policy evaluation
-- **Early Universe Cosmology:** The Inflaton field, AGNs, gamma-ray bursts, superclusters & supervoids, high energy neutrinos, pulsar timing arrays, SETI
+- **Early Universe Cosmology:** The Inflaton field, AGNs, gamma-ray bursts, high energy neutrinos, pulsar timing arrays, SETI
 - **History & Philosophy of Science:** Paradigm shifts, theoretical consensus, general science communication
 
 #### Featured Work
